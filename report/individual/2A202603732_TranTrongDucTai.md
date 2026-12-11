@@ -1,6 +1,6 @@
 # Báo cáo Day 24 · Track 3 · Trần Trọng Đức Tài · 2A202603732
 
-Fork: https://github.com/TranTrongDucTai/K5-L3B-Track3-Day24-TranTrongDucTai-2A202603732-MCP-A2A-AI-Gateway
+Fork: https://github.com/DucTai2804/K5-L3B-Track3-Day24-TranTrongDucTai-2A202603732-MCP-A2A-AI-Gateway
 
 ## 0. Dự đoán (viết và commit TRƯỚC khi chạy thí nghiệm)
 
